@@ -1,0 +1,6 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+.button {
+    @apply btn bg-purple-100 text-purple-500 px-4 py-2 font-semibold text-lg rounded-none border-none; 
+}
